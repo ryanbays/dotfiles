@@ -25,8 +25,6 @@ local plugins = {
             build = "make tiktoken",                            -- Only on MacOS or Linux
             opts = {
                 system_prompt = 'COPILOT_INSTRUCTIONS',
-
-                model = "gpt-5.2",
                 agent = "copilot",
                 sticky = { "#buffer", "#files" },
                 window = {
@@ -144,7 +142,6 @@ local plugins = {
     },
     {
         'nvim-telescope/telescope.nvim',
-        tag = '0.1.6',
         dependencies = { 'nvim-lua/plenary.nvim' },
     },
     {
