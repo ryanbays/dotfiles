@@ -25,8 +25,6 @@ local plugins = {
             build = "make tiktoken",                            -- Only on MacOS or Linux
             opts = {
                 system_prompt = 'COPILOT_INSTRUCTIONS',
-
-                model = "gpt-5.2",
                 agent = "copilot",
                 sticky = { "#buffer", "#files" },
                 window = {
