@@ -1,38 +1,75 @@
-@import url('/home/rb/.cache/wal/colors-waybar.css');
-@define-color mauve @color9;
-@define-color red @color9;
-@define-color lavender @color7;
-@define-color text @color7;
+@import url("/home/rb/.cache/wal/colors-waybar.css");
 
 * {
-    all: unset;
-    font-family: 'CaskaydiaMono NFM', monospace;
-    font-size: 18px;
-    outline: none;
-    border: none;
-    text-shadow: none;
-    background-color: transparent;
+    font-family: "JetBrainsMono Nerd Font", monospace;
+    font-size: 13px;
 }
 
 window {
-    all: unset;
-    padding: 20px;
-    border-radius: 0px;
-    background-color: alpha(@background, .5);
-}
-
-#inner-box {
-    margin: 2px;
-    padding: 5px;
-    border: none;
-
+    margin: 0px;
+    background-color: alpha(@background, .3);
+    border-radius: 10px;
 }
 
 #outer-box {
+    margin: 14px;
+}
+
+#input {
+    margin-bottom: 10px;
     border: none;
+    border-radius: 12px;
+    background-color: @color0;
+    color: @foreground;
+    padding: 12px 16px;
+}
+
+#input:focus {
+    outline: none;
+    box-shadow: 0 0 0 1px @color4;
 }
 
 #scroll {
+    margin-top: 4px;
+}
+
+#inner-box {
+    padding: 4px;
+}
+
+/* Each wallpaper tile - fixed footprint so the grid stays even
+   since every thumbnail fed in is already the same crop-filled size */
+#entry {
+    padding: 8px;
+    margin: 6px;
+    border-radius: 14px;
+    background-color: @color0;
+    border: 2px solid transparent;
+    min-width: 200px;
+}
+
+#entry:hover {
+    border: 2px solid @color8;
+}
+
+#entry:selected {
+    background-color: alpha(@color4, 0.15);
+    border: 2px solid @color4;
+}
+
+#img {
+    margin-bottom: 6px;
+    border-radius: 8px;
+}
+
+#text {
+    color: @color8;
+    font-size: 11px;
+}
+
+#entry:selected #text {
+    color: @foreground;
+}#scroll {
     margin: 0px;
     padding: 30px;
     border: none;
@@ -66,14 +103,15 @@ window {
 #input:focus {
     outline: none;
     border: none;
-
     border-radius: 10;
 }
 
 #text {
     margin: 5px;
     border: none;
-    color: @text;
+    padding: 10px;
+    font-size: 16px;
+    color: @foreground;
     outline: none;
 }
 
@@ -84,22 +122,21 @@ window {
 
 #entry arrow {
     border: none;
-    color: @lavender;
-
+    color: @color10;
 }
 
 #entry:selected {
     border: 2px;
-    border-color: @red;
+    border-color: @foreground;
     border-style: solid;
     border-radius: 20px;
     background-color: alpha(@background, .2);
 }
 
 #entry:selected #text {
-    color: @mauve;
+    color: @foreground;
 }
 
 #entry:drop(active) {
-    background-color: @lavender !important;
+    background-color: @color8 !important;
 }
