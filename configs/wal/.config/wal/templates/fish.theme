@@ -1,0 +1,53 @@
+# pywal template for fish shell
+# Save this file to ~/.config/wal/templates/colors-fish.fish
+# pywal will render it to ~/.cache/wal/colors-fish.fish
+# Source it from your fish config, e.g.:
+#   source ~/.cache/wal/colors-fish.fish
+
+fish_color_autosuggestion {color8.strip}
+fish_color_cancel {color9.strip} --reverse
+fish_color_command {color14.strip}
+fish_color_comment {color8.strip}
+fish_color_cwd {color10.strip}
+fish_color_cwd_root {color9.strip}
+fish_color_end {color11.strip}
+fish_color_error ff3333
+fish_color_escape {color13.strip}
+fish_color_hg_added {color10.strip}
+fish_color_hg_clean {color10.strip}
+fish_color_hg_copied {color13.strip}
+fish_color_hg_deleted {color9.strip}
+fish_color_hg_dirty {color9.strip}
+fish_color_hg_modified {color11.strip}
+fish_color_hg_renamed {color13.strip}
+fish_color_hg_unmerged {color9.strip}
+fish_color_hg_untracked {color11.strip}
+fish_color_history_current --bold
+fish_color_host {color12.strip}
+fish_color_host_remote {color12.strip}
+fish_color_keyword {color13.strip}
+fish_color_match --background={color12.strip}
+fish_color_normal {foreground.strip}
+fish_color_operator {color10.strip}
+fish_color_option {color11.strip}
+fish_color_param {color12.strip}
+fish_color_quote {color11.strip}
+fish_color_redirection {foreground.strip}
+fish_color_search_match --background={color8.strip}
+fish_color_selection --background={color8.strip}
+fish_color_status {color9.strip}
+fish_color_user {color14.strip}
+fish_color_valid_path --underline
+fish_pager_color_background
+fish_pager_color_completion {foreground.strip}
+fish_pager_color_description {color8.strip}
+fish_pager_color_prefix {color14.strip}
+fish_pager_color_progress {color8.strip}
+fish_pager_color_secondary_background
+fish_pager_color_secondary_completion
+fish_pager_color_secondary_description
+fish_pager_color_secondary_prefix
+fish_pager_color_selected_background --background={color8.strip}
+fish_pager_color_selected_completion {foreground.strip}
+fish_pager_color_selected_description {color8.strip}
+fish_pager_color_selected_prefix {color14.strip}
