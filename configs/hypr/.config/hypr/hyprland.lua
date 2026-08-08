@@ -25,7 +25,7 @@ end
 
 hl.workspace_rule({
     workspace = "1",
-    monitor = mm.main_monitor,
+    monitor = "DP-1",
 })
 
 hl.config({
