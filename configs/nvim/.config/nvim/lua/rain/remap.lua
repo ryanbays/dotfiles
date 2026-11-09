@@ -2,18 +2,21 @@ vim.g.mapleader = " "
 vim.keymap.set("n", "<leader>w", vim.cmd.w)
 vim.keymap.set("n", "<leader>pv",
     function() require("telescope").extensions.file_browser.file_browser { path = "%:p:h", select_buffer = true, hidden = true, no_ignore = false } end)
-vim.keymap.set("n", "<leader>c", vim.cmd.CopilotChatOpen)
-vim.keymap.set("v", "<leader>c", vim.cmd.CopilotChatExplain)
+vim.keymap.set("n", "<leader>co", vim.cmd.CopilotChatOpen)
+vim.keymap.set("v", "<leader>ce", vim.cmd.CopilotChatExplain)
+vim.keymap.set("n", "<leader>ce", ":Copilot enable<CR>")
+vim.keymap.set("n", "<leader>cd", ":Copilot disable<CR>")
 vim.keymap.set("n", "<leader>nc", "<C-w>s <C-w>w <C-c> :term<Enter>")
 vim.keymap.set("n", "<leader>tt", ":Telescope themes<CR>")
 vim.keymap.set("n", "<leader>tp", ":TransparentToggle<CR>")
 
 
 -- Hightlights all (Ctrl+a)
-vim.keymap.set("n", "<C-a>", "gg<Home>vG<End>")
+-- vim.keymap.set("n", "<C-a>", "gg<Home>vG<End>")
 
 -- So that lsp hints appear
 vim.keymap.set("i", "<C-c>", "<Esc>")
+
 
 -- Language shortcuts
 -- Go
