@@ -1,1 +1,5 @@
 /yay/
+lazy-lock.json
+*.frag
+configs/fish/.config/fish/completions/
+configs/hypr/.config/hypr/.luarc.json

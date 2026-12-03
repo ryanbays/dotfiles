@@ -22,3 +22,8 @@ vim.keymap.set("n", "<leader>fg", function()
         builtin.live_grep()
     end
 end, {})
+
+
+require('remote-sshfs').setup {
+    connections = { sshfs_args = { "-o reconnect", "-o idmap=user" } }
+}
