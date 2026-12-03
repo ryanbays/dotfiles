@@ -26,11 +26,9 @@ if fh then
 end
 
 if osname == "GNU/Linux" then
-    vim.notify("Using Linux config", "info", { title = "Start up" })
     vim.g.undotree_DiffCommand = "diff"
     vim.opt.undodir = vim.fn.expand("$HOME/.config/nvim-data/undo")
 elseif osname == "Windows" then
-    vim.notify("Using Windows config")
     vim.g.undotree_DiffCommand = "FC"
     vim.opt.undodir = vim.fn.expand("$HOME/AppData/Local/nvim-data/undo")
 else
@@ -43,3 +41,5 @@ vim.opt.incsearch = true
 vim.opt.termguicolors = true
 
 vim.opt.updatetime = 50
+
+return osname
